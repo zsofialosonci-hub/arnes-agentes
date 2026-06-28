@@ -14,6 +14,7 @@ Las plantillas viven en [`global/`](global/):
 | [`AGENTS.md`](global/AGENTS.md) | **Contexto estable del proyecto.** Stack, comandos, mapa del repo, convenciones, reglas duras. Una copia por proyecto. | Raíz del proyecto |
 | [`MEMORY.md`](global/MEMORY.md) | **Índice de memoria viva.** Apunta a archivos `feedback_*` / `project_*` / `reference_*` con cosas aprendidas durante el trabajo. Opcional. | Raíz del proyecto |
 | [`DESIGN.md`](global/DESIGN.md) | **Sistema de diseño del proyecto.** Tokens, lenguaje visual, componentes. Opcional, recomendable si el proyecto tiene UI con sistema propio. | Raíz del proyecto |
+| [`guia-estilo-gi.md`](guia-estilo-gi.md) | **Guía de voz y estilo para textos.** Reglas para escribir como una persona, no como una IA. Cárgala como contexto antes de cualquier tarea de escritura. | Donde la necesites |
 
 ## Filosofía
 
